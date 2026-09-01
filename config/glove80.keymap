@@ -807,13 +807,20 @@
         //   left        S=session-tree  D=detach  Z=zoom  C=new-window  V=split|  B=split_
         //   right       N=next-window   M=prev-window
         //   right top   O = copy pane cwd to Mac clipboard (VS Code bridge; pairs with tmux.conf `bind o`)
+        //   left  bottom V/B = \ and -  → grid splits: subdivide the focused pane
+        //   left  home   F/G = | and _  → full-span splits: span the whole window
+        //
+        // V/B keep the keys the fingers already know and get the split that is
+        // wanted more often; F/G sit directly above, same fingers. Both forms
+        // stay reachable — the config bound only the full-span one before, which
+        // is what made a 2x2 grid impossible.
         tmux_layer {
             bindings = <
             &trans  &trans  &trans  &trans  &trans                                                                                      &trans  &trans  &trans  &trans  &trans
             &trans  &trans  &trans  &trans  &trans  &trans                                                                      &trans  &trans  &trans  &trans  &trans  &trans
             &trans  &trans  &trans  &trans  &trans  &trans                                                                      &trans  &trans  &trans  &tmux_key O  &trans  &trans
-            &trans  &trans  &tmux_key S  &tmux_key D  &trans  &trans                                                            &tmux_key H  &tmux_key J  &tmux_key K  &tmux_key L  &trans  &trans
-            &trans  &tmux_key Z  &trans  &tmux_key C  &tmux_key LS(BSLH)  &tmux_key LS(MINUS)  &trans &trans &trans  &trans &trans &trans  &tmux_key N  &tmux_key P  &trans  &trans  &trans  &trans
+            &trans  &trans  &tmux_key S  &tmux_key D  &tmux_key LS(BSLH)  &tmux_key LS(MINUS)                                    &tmux_key H  &tmux_key J  &tmux_key K  &tmux_key L  &trans  &trans
+            &trans  &tmux_key Z  &trans  &tmux_key C  &tmux_key BSLH  &tmux_key MINUS  &trans &trans &trans  &trans &trans &trans  &tmux_key N  &tmux_key P  &trans  &trans  &trans  &trans
             &trans  &trans  &trans  &trans  &trans  &trans &trans &trans  &trans &trans &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };

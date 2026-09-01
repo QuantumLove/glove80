@@ -3961,13 +3961,17 @@ path.combo {
 <tspan x="0" dy="-0.6em" style="font-size: 78%">&amp;tmux_key</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">D</tspan>
 </text>
 </g>
-<g transform="translate(252, 196)" class="key trans keypos-38">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(252, 196)" class="key keypos-38">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;tmux_key</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">LS(BSLH</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">)</tspan>
+</text>
 </g>
-<g transform="translate(308, 196)" class="key trans keypos-39">
-<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(308, 196)" class="key keypos-39">
+<rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
+<text x="0" y="0" class="key tap">
+<tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;tmux_key</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">LS(</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">MINUS)</tspan>
+</text>
 </g>
 <g transform="translate(700, 196)" class="key keypos-40">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -4024,13 +4028,13 @@ path.combo {
 <g transform="translate(252, 252)" class="key keypos-50">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;tmux_key</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">LS(BSLH</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">)</tspan>
+<tspan x="0" dy="-0.6em" style="font-size: 78%">&amp;tmux_key</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">BSLH</tspan>
 </text>
 </g>
 <g transform="translate(308, 252)" class="key keypos-51">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
-<tspan x="0" dy="-1.2em" style="font-size: 78%">&amp;tmux_key</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">LS(</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">MINUS)</tspan>
+<tspan x="0" dy="-0.6em" style="font-size: 78%">&amp;tmux_key</tspan><tspan x="0" dy="1.2em" style="font-size: 78%">MINUS</tspan>
 </text>
 </g>
 <g transform="translate(371, 312) rotate(30.0)" class="key trans keypos-52">
